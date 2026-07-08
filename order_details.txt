@@ -1,0 +1,171 @@
+--------- NEW ORDER ---------
+Name: aijaz
+location:hostel11
+Phone: 03337023414
+Food Charges: Rs 300
+Delivery Charges: Rs 60
+Total Bill: Rs 360
+-----------------------------
+
+--------- NEW ORDER ---------
+Name: aijaz
+location:hostel11
+Phone: 03337023414
+Food Charges: Rs 300
+Delivery Charges: Rs 60
+Total Bill: Rs 360
+-----------------------------
+
+--------- NEW ORDER ---------
+Name: Aijaz
+location:hostel11
+Phone: 03337023414
+Food Charges: Rs 1400
+Delivery Charges: Rs 60
+Total Bill: Rs 1460
+-----------------------------
+
+--------- NEW ORDER ---------
+Name: aijaz
+location:hostel11
+Phone: 03337023414
+Food Charges: Rs 900
+Delivery Charges: Rs 60
+Total Bill: Rs 960
+-----------------------------
+
+--------- NEW ORDER ---------
+Name: aijaz
+location:dfgh
+Phone: 3456
+Food Charges: Rs 1500
+Delivery Charges: Rs 60
+Total Bill: Rs 1560
+-----------------------------
+
+--------- NEW ORDER ---------
+Name: aijaz
+location:gwhc
+Phone: hbvhdvbd
+Food Charges: Rs 900
+Delivery Charges: Rs 60
+Total Bill: Rs 960
+-----------------------------
+
+--------- NEW ORDER ---------
+Name: hashim
+location:hostel11
+Phone: 03347646
+Food Charges: Rs 2000
+Delivery Charges: Rs 60
+Total Bill: Rs 2060
+-----------------------------
+
+--------- NEW ORDER ---------
+Name: aijaz
+location:hostel
+Phone: 567890
+Food Charges: Rs 300
+Delivery Charges: Rs 60
+Total Bill: Rs 360
+-----------------------------
+
+--------- NEW ORDER ---------
+Name: hxj
+location:wxkgqdwx
+Phone: 03337023414
+Food Charges: Rs 1500
+Delivery Charges: Rs 60
+Total Bill: Rs 1560
+-----------------------------
+
+--------- NEW ORDER ---------
+Name: aijaz
+location:hostel
+Phone: 03337023414
+Food Charges: Rs 800
+Delivery Charges: Rs 60
+Total Bill: Rs 860
+-----------------------------
+
+--------- NEW ORDER ---------
+Name: aijaz
+location:hostel11
+Phone: 03337023414
+Food Charges: Rs 1500
+Delivery Charges: Rs 60
+Total Bill: Rs 1560
+-----------------------------
+
+--------- NEW ORDER ---------
+Name: aijaz
+location:hostel11
+Phone: 03337023414
+Food Charges: Rs 2400
+Delivery Charges: Rs 60
+Total Bill: Rs 2460
+-----------------------------
+
+--------- NEW ORDER ---------
+Name: danish
+location:hostel9
+Phone: 03337023414
+Food Charges: Rs 800
+Delivery Charges: Rs 60
+Total Bill: Rs 860
+-----------------------------
+
+--------- NEW ORDER ---------
+Name: bdcbs
+location:zbdcnbcz
+Phone: 03337023414
+Food Charges: Rs 400
+Delivery Charges: Rs 60
+Total Bill: Rs 460
+-----------------------------
+
+--------- NEW ORDER ---------
+Name: aijaz
+location:cbjdvcj
+Phone: 03337023414
+Food Charges: Rs 1600
+Delivery Charges: Rs 60
+Total Bill: Rs 1660
+-----------------------------
+
+--------- NEW ORDER ---------
+Name: aijaz
+location:hostel 11
+Phone: 03337023414
+Food Charges: Rs 900
+Delivery Charges: Rs 60
+Total Bill: Rs 960
+-----------------------------
+
+--------- NEW ORDER ---------
+Name: maryam
+location:nwb
+Phone: 03337023414
+Food Charges: Rs 3000
+Delivery Charges: Rs 60
+Total Bill: Rs 3060
+-----------------------------
+
+--------- NEW ORDER ---------
+Name: bcjsbc
+location:bsjd
+Phone: 03337023413
+Food Charges: Rs 300
+Delivery Charges: Rs 60
+Total Bill: Rs 360
+-----------------------------
+
+--------- NEW ORDER ---------
+Name: bilal
+location:krchi
+Phone: 03337023415
+Food Charges: Rs 3350
+Delivery Charges: Rs 60
+Total Bill: Rs 3410
+-----------------------------
+
